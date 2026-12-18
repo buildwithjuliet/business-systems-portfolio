@@ -23,7 +23,7 @@ I identify operational problems, design practical solutions, build and integrate
 
 ## Tools
 
-Claude Code, Claude, n8n, JavaScript, Cloudflare, Gmail API, Supabase, Notion
+Claude Code, Claude Cowork, Claude, n8n, JavaScript, Cloudflare, Gmail API, Supabase, Notion
 
 ## Projects
 
