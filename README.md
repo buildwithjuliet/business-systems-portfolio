@@ -2,23 +2,28 @@
 
 ![banner](assets/github-banner-animated.svg)
 
-# buildwithjuliet
+# Business Systems Developer
 
-I build AI agents and automation that handle the repetitive admin and operational work founders keep paying people to do. Inbox. Orders & CRM. Content. Custom workflows.
+Websites, custom business tools, AI agents and workflow automation.
 
 ## Why I build these
 
-I know how it feels to have your time eaten up by tasks that aren't actually helping your business grow. You are an expert at your mission, but you're drowning in the day-to-day work required to keep it moving.
+I understand how frustrating it is to have your time consumed by repetitive tasks that take attention away from running and growing a business. Business owners should be able to focus on their expertise without getting buried in the work required to keep everything running.
 
-I build custom AI agents to act as your digital team. They don't just "automate" — they think, organize, and handle the heavy lifting so you can get back to building your vision.
+## What I build
+
+- **Websites** for small businesses, with built-in editors that allow owners to manage their own content.
+- **Custom business tools** for managing leads, outreach, projects, content and day-to-day operations.
+- **AI agents** that organise inboxes, assist with email responses and escalate tasks when human input is needed.
+- **Workflow automation** for orders, payments, follow-ups and customer communications.
 
 ## How I work
 
-I am not just writing code; I am building systems that work for you. I focus on:
+I identify operational problems, design practical solutions, build and integrate the necessary systems, then test them before deployment. My focus is on creating reliable tools that reduce manual work, minimise errors and give business owners more control over their operations.
 
-- **Saving you time:** Taking the repetitive work off your plate.
-- **Reducing errors:** Making sure your systems run smoothly every single time.
-- **Supporting growth:** Helping you focus on the big-picture decisions that actually matter.
+## Tools
+
+Claude Code, Claude, n8n, JavaScript, Cloudflare, Gmail API, Supabase, Notion
 
 ## Projects
 
