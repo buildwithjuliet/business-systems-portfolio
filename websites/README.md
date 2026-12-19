@@ -6,7 +6,7 @@ Every project starts with a problem.
 
 ## Anah Cakes
 
-A cake shop in Awka that was losing hours to back and forth.
+A cake shop in Nigeria that was losing hours to back and forth.
 
 ![Anah Cakes](images/anahcakes.jpg)
 
