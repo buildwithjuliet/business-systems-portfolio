@@ -14,8 +14,8 @@ I understand how frustrating it is to have your time consumed by repetitive task
 
 - **Websites** for small businesses, with built-in editors that allow owners to manage their own content.
 - **Custom business tools** for managing leads, outreach, projects, content and day-to-day operations.
-- **AI agents** that organise inboxes, assist with email responses and escalate tasks when human input is needed.
-- **Workflow automation** for orders, payments, follow-ups and customer communications.
+- **AI agents** that handle repetitive work such as sorting, replying and lead handling, and ask a person when unsure.
+- **Workflow automation** that connects the tools a business already uses, from onboarding and follow ups to payments and alerts.
 
 ## How I work
 
