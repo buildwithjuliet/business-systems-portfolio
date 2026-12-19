@@ -25,6 +25,12 @@ I identify operational problems, design practical solutions, build and integrate
 
 Claude Code, Claude Cowork, Claude, n8n, JavaScript, Cloudflare, Gmail API, Supabase, Notion
 
+## Case studies
+
+- **[hq: a business operations system](./hq/README.md)**: one system for leads, clients, team, automations, invoices and content.
+- **[Website editor](./website-editor/README.md)**: owners update their own websites, from a phone or computer.
+- **[Websites](./websites/README.md)**: websites built for businesses and professionals.
+
 ## Projects
 
 - **[SmartInboxCleanup](./SmartInboxCleanup)** — an on-demand AI agent that deep-cleans an existing Gmail backlog in one pass. Stress-tested live on a real 18,000+ email inbox, with self-healing error recovery so a dropped connection never leaves a customer's cleanup stuck. [Full build log & incident postmortem →](./SmartInboxCleanup) · [Try it live](https://smartinboxcleanup.buildwithjuliet.com/)
