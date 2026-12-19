@@ -10,6 +10,12 @@ Owners change words, prices, photos and links themselves, on a phone or computer
 
 A client sent many requests for changes on a website. Each one was small, but it raised a question: what happens when several clients ask at the same time? Waiting would slow them down, and the work would pile up. So buildwithjuliet took the initiative to build an easier and more independent way to manage a website: an editor for people who are not developers, so owners can make their own changes, from their phones, whenever they need to.
 
+## See it working
+
+Click the words, type the new ones, then publish.
+
+![An edit being made and published](images/editor-clip.gif)
+
 ## How it works
 
 ### The editor

@@ -23,7 +23,7 @@
   </ellipse>
 
   <text x="560" y="41" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="21" font-weight="800" letter-spacing="-0.2" fill="#f7efe2">
-    Let&#8217;s get you scaling faster.
+    Let&#8217;s make work run smoother.
     <animate attributeName="opacity" values="0.6;1;0.6"
       keyTimes="0;0.5;1" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
       dur="2.4s" repeatCount="indefinite"/>

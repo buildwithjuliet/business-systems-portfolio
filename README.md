@@ -33,6 +33,7 @@ Claude Code, Claude Cowork, Claude, n8n, JavaScript, Cloudflare, Gmail API, Supa
 
 ## Projects
 
+- **[hq Automation](./hq%20Automation/README.md)**: the n8n workflows behind hq, for onboarding emails, follow up reminders, catching replies, client emails, website events and error alerts.
 - **[SmartInboxCleanup](./SmartInboxCleanup)** — an on-demand AI agent that deep-cleans an existing Gmail backlog in one pass. Stress-tested live on a real 18,000+ email inbox, with self-healing error recovery so a dropped connection never leaves a customer's cleanup stuck. [Full build log & incident postmortem →](./SmartInboxCleanup) · [Try it live](https://smartinboxcleanup.buildwithjuliet.com/)
 - **[Order & Customer Communication — Kulz Laundry](./Order%20%26%20Customer%20Communication%20%E2%80%94%20Kulz%20Laundry)** — an end to end order intake, invoicing, and status communication system for a laundry business, replacing a fully manual paper and WhatsApp process. Includes a duplicate-customer merge system that escalates ambiguous cases to a human instead of guessing. [Full build log →](./Order%20%26%20Customer%20Communication%20%E2%80%94%20Kulz%20Laundry)
 - **[POS Payment Confirmation](./POS%20Payment%20Confirmation)**: a real-time confirmation agent for a POS merchant who had been duped. Her payment provider (Moniepoint) sends a signed notification for every transaction, n8n verifies it, and she gets a WhatsApp message only when a payment is truly confirmed. No message means check before releasing cash or goods, whatever any screen says. Tested on live transactions, with the potential to grow into a product as more merchants use it.
@@ -42,8 +43,10 @@ Claude Code, Claude Cowork, Claude, n8n, JavaScript, Cloudflare, Gmail API, Supa
 
 ## Let's connect
 
-![let's connect](assets/footer-cta.svg)
+![let's connect](assets/connect-button.svg)
 
-I am always looking to connect with founders who are ready to stop managing tasks and start scaling their impact. If you want to see how an AI agent can transform your daily workflow, let's talk.
+I’m always open to connecting with businesses looking for practical digital solutions and teams seeking someone who can take ownership of operations, systems and process improvement.
+
+Whether you need a website, a custom business tool, workflow automation or someone to help make your operations run more smoothly, let’s connect.
 
 kosy@buildwithjuliet.com &middot; [buildwithjuliet.com](https://buildwithjuliet.com)
