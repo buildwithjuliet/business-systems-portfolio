@@ -1,6 +1,6 @@
-![welcome](assets/welcome-mat.svg)
+![welcome](assets/welcome-systems.svg)
 
-![banner](assets/github-banner-animated.svg)
+![banner](assets/banner-systems.svg)
 
 # Business Systems Developer
 
